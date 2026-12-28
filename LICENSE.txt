@@ -1,0 +1,12 @@
+Copyright © 2026 adhaka2901. All rights reserved.
+
+You may use this planner through the public website for personal,
+noncommercial educational planning. You may share the website link.
+No permission is granted to redistribute, rehost, rebrand, sell or
+claim authorship of the original software, artwork or written content
+without prior written permission from the rights holder.
+
+These terms do not restrict rights under applicable law or GitHub's
+Terms of Service. They do not claim ownership of course facts,
+Georgia Tech materials, third-party content or trademarks. Third-party
+materials remain subject to their respective terms.
